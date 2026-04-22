@@ -13,7 +13,7 @@ public class OrderOutboxMapper {
                 .createdBy(order.getCreatedBy())
                 .city(order.getCity())
                 .street(order.getStreet())
-                .house(order.getApartment())
+                .house(order.getHouse())
                 .apartment(order.getApartment())
                 .createdAt(order.getCreatedAt())
                 .build();

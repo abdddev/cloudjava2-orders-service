@@ -65,6 +65,8 @@ external:
 
 management:
   endpoints:
+    access:
+      default: unrestricted
     web:
       exposure:
         include: "*"
